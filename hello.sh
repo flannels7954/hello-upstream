@@ -1,3 +1,3 @@
 #!/bin/sh
-echo "Hello patched"
+echo "Hello world"
 echo "version: $VERSION"
